@@ -2,4 +2,4 @@ Yaşadığınız çevre ile kısıtlı kalmak istemiyorsanız [sohbet odaları](
 
 Ücretsiz ve Güvenilir Sohbet 
 
-Kendiniz için belirleyeceğiniz sadece bir takma isim üzerinden doğrudan farklı sohbet odalarına bağlanabilirsiniz. Özellikle her sohbet odasında o şehirli insanlar bir araya gelmektedir. Böylece şehri bilen insanlar ile daha keyifli ve [eğlenceli sohbet](https://sohbet.page)ler gerçekleştirilebilmektedir. Ücretsiz şekilde bu güvenilir sohbet sitesini kullanabilir; farklı konular üzerinden eğlenceli sohbetlere dahil olabilirsiniz.
+Kendiniz için belirleyeceğiniz sadece bir takma isim üzerinden doğrudan farklı sohbet odalarına bağlanabilirsiniz. Özellikle her sohbet odasında o şehirli insanlar bir araya gelmektedir. Böylece şehri bilen insanlar ile daha keyifli ve eğlenceli [sohbet](https://sohbet.page)ler gerçekleştirilebilmektedir. Ücretsiz şekilde bu güvenilir sohbet sitesini kullanabilir; farklı konular üzerinden eğlenceli sohbetlere dahil olabilirsiniz.
